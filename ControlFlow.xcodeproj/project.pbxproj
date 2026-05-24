@@ -6,13 +6,33 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1EB225FB2CFE47B3002C4FAB /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 1EB225FA2CFE47B3002C4FAB /* FirebaseAuth */; };
+		1EB225FD2CFE47B3002C4FAB /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1EB225FC2CFE47B3002C4FAB /* FirebaseCore */; };
+		1EB225FF2CFE47B3002C4FAB /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 1EB225FE2CFE47B3002C4FAB /* FirebaseFirestore */; };
+		1EB226012CFE47B3002C4FAB /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 1EB226002CFE47B3002C4FAB /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1EB225E62CFE41EA002C4FAB /* ControlFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ControlFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1EB226372D00DBD5002C4FAB /* Exceptions for "ControlFlow" folder in "ControlFlow" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1EB225E52CFE41EA002C4FAB /* ControlFlow */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1EB225E82CFE41EA002C4FAB /* ControlFlow */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1EB226372D00DBD5002C4FAB /* Exceptions for "ControlFlow" folder in "ControlFlow" target */,
+			);
 			path = ControlFlow;
 			sourceTree = "<group>";
 		};
@@ -23,6 +43,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1EB225FD2CFE47B3002C4FAB /* FirebaseCore in Frameworks */,
+				1EB226012CFE47B3002C4FAB /* FirebaseStorage in Frameworks */,
+				1EB225FB2CFE47B3002C4FAB /* FirebaseAuth in Frameworks */,
+				1EB225FF2CFE47B3002C4FAB /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +89,10 @@
 			);
 			name = ControlFlow;
 			packageProductDependencies = (
+				1EB225FA2CFE47B3002C4FAB /* FirebaseAuth */,
+				1EB225FC2CFE47B3002C4FAB /* FirebaseCore */,
+				1EB225FE2CFE47B3002C4FAB /* FirebaseFirestore */,
+				1EB226002CFE47B3002C4FAB /* FirebaseStorage */,
 			);
 			productName = ControlFlow;
 			productReference = 1EB225E62CFE41EA002C4FAB /* ControlFlow.app */;
@@ -78,7 +106,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1600;
-				LastUpgradeCheck = 1600;
+				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					1EB225E52CFE41EA002C4FAB = {
 						CreatedOnToolsVersion = 16.0;
@@ -94,6 +122,9 @@
 			);
 			mainGroup = 1EB225DD2CFE41EA002C4FAB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1EB225F92CFE47B3002C4FAB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1EB225E72CFE41EA002C4FAB /* Products */;
 			projectDirPath = "";
@@ -160,6 +191,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = L7JYY527NW;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -183,6 +215,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -223,6 +256,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = L7JYY527NW;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -239,6 +273,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -252,12 +287,13 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"ControlFlow/Preview Content\"";
-				DEVELOPMENT_TEAM = L7JYY527NW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ControlFlow/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app requires access to the user's location";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -281,12 +317,13 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"ControlFlow/Preview Content\"";
-				DEVELOPMENT_TEAM = L7JYY527NW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ControlFlow/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app requires access to the user's location";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -324,6 +361,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1EB225F92CFE47B3002C4FAB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1EB225FA2CFE47B3002C4FAB /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1EB225F92CFE47B3002C4FAB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		1EB225FC2CFE47B3002C4FAB /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1EB225F92CFE47B3002C4FAB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		1EB225FE2CFE47B3002C4FAB /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1EB225F92CFE47B3002C4FAB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		1EB226002CFE47B3002C4FAB /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1EB225F92CFE47B3002C4FAB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1EB225DE2CFE41EA002C4FAB /* Project object */;
 }
